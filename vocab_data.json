@@ -1,0 +1,717 @@
+{
+    "【方向、位置與空間】": {
+        "in-, im-, intro- (向內、進入)": {
+            "include": {
+                "meaning": "包含、包括 (v.)",
+                "etymology": "in-（向內）+ clude（字根：關閉 clud / clus） → 關在內部 → 包含、包括。",
+                "usage": "常用於商業合約、產品規格、報銷政策或電子郵件附件說明。主要結構為 include A in B（將 A 包含在 B 中）。",
+                "collocations": "• include tax（含稅）\\n• include details（包含細節）\\n• be included in...（被包含在⋯中）\\n• including...（介係詞. 包括⋯在內）",
+                "extensions": "• exclude (v. 排除、排斥)：ex-（向外）+ clude（關閉） → 關在外面 → 排除。\\n• exclusion (n. 排除在外、排斥)。",
+                "examples": "“I’ve included the information with this email, as well as the results of the survey.”\\n（我已將此資訊以及問卷調查結果一併附在（包含在）這封電子郵件中。）"
+            },
+            "introduce": {
+                "meaning": "引進、採用、推行、介紹 (v.)",
+                "etymology": "intro-（向內、進入）+ duce / duct（字根：引導 lead） → 引導進來 → 介紹、引進、採用。",
+                "usage": "在多益情境中，此字多用於「引進新技術、推行新政策、發表新產品」，而不僅僅是人際間的自我介紹。",
+                "collocations": "• introduce a policy（推行政策）\\n• introduce a product（發表新產品）\\n• introduce A to B（向 B 介紹 A / 為 B 引進 A）\\n• introduction of...（⋯的引進/採用）",
+                "extensions": "• produce (v. 生產)：pro-（向前）+ duce（引導） → 向前引導出成果 → 生產。\\n• reduce (v. 減少)：re-（往回）+ duce（引導） → 往回引導 → 減少。",
+                "examples": "“Apple has sold many millions of iPods since the product was introduced in 2001.”\\n（自從該產品於 2001 年推出（引進市場）以來，蘋果公司已售出數百萬台 iPod。）"
+            },
+            "invest": {
+                "meaning": "投資 (v.)",
+                "etymology": "in-（進入、使成為）+ vest（字根：穿衣、賦予 vest） → 穿上衣服/把資金注入特定項目以賦予其價值 → 投資。",
+                "usage": "極高頻的財務字彙，不論動詞或名詞，後方介係詞固定搭配 in，即 invest in sth。",
+                "collocations": "• foreign investment（外國投資/外資）\\n• capital investment（資本投資）\\n• invest in stock market（投資股票市場）\\n• return on investment (ROI)（投資報酬率）",
+                "extensions": "• divest (v. 撤資、剝奪) ：di-（分開、去除）+ vest（穿衣/投入） → 脫下衣服 → 撤回投資。",
+                "examples": "“She went over a lot of pitfalls that new investors often fall into...”\\n（她詳細說明了許多新投資者常落入的陷阱⋯）"
+            },
+            "implement": {
+                "meaning": "執行、實施 (v.)",
+                "etymology": "im-（進入、使成為）+ ple（字根：填滿 ple / ply / plic） → 往內填滿、落實使完整化 → 執行、實施。",
+                "usage": "後方通常接抽象的計畫或制度，如 changes（改變）、policies（政策）、strategies（策略），表示正式將其付諸實行。",
+                "collocations": "• implement a strategy（執行策略）\\n• implement a policy（實施政策）",
+                "extensions": "• complete (adj. 完整的 / v. 完成)。\\n• complement (n. 補足、配備)：com-（共同）+ ple（填滿） → 共同填滿 → 補足、配備。",
+                "examples": "“The accounting department has suggested that we implement some changes in order to reduce the monthly department expenses.”\\n（會計部門建議我們執行（實施）一些變革，以減少每月的部門開支。）"
+            },
+            "instructions": {
+                "meaning": "用法說明、操作指南 (n.)",
+                "etymology": "in-（向內、進入）+ struct（字根：建築、建構 struct / stru） → 往腦袋內部建構（知識與規則） → 教導、指引、操作指南。",
+                "usage": "通常以複數形 instructions 出現，表示產品的組裝/操作說明書，或是主管給予的工作指示。",
+                "collocations": "• detailed instructions（詳細說明）\\n• clear instructions（清晰的指示）\\n• follow instructions（遵循指示/說明）",
+                "extensions": "• structure (n. 結構、組織)。\\n• construct (v. 建造、建設)。\\n• restructure (v. 重組、改組)。",
+                "examples": "“To register for the event, go to www.10techfair.com and follow the provided instructions.”\\n（若要註冊此活動，請至官網並遵循提供的指引說明。）"
+            },
+            "incorporate": {
+                "meaning": "融入、合併成立、註冊公司 (v.)",
+                "etymology": "in-（進入、向內）+ corp（字根：身體、團體 corp） → 併入團體/融入同一個肉體中 → 合併、融入、註冊成立公司。",
+                "usage": "法律與公司設立上指將企業註冊為正式法人；一般寫作中 incorporate A into B 表示將元素、想法或系統「融入」另一主體中。",
+                "collocations": "• incorporate design features（融入設計特色）\\n• incorporate feedback（融入反饋意見）",
+                "extensions": "• corporation (n. 大公司、集團法人)。\\n• corporate (adj. 公司的、企業的)。",
+                "examples": "“Several small businesses decided to incorporate into one company.”\\n（數家小型企業決定合併成立（註冊成立法人）一家公司。）"
+            },
+            "increase": {
+                "meaning": "增加 (v. / n.)",
+                "etymology": "in-（進入、向內）+ creas（字根：成長 cresc / creas） → 往內成長 → 增加、成長。",
+                "usage": "用於描述銷售額、利潤、成本或數據的上升。可作動詞亦可作名詞。",
+                "collocations": "• increase sales（增加銷售額）\\n• steadily increase（穩定增加）",
+                "extensions": "• decrease (v./n. 減少)：de-（向下）+ creas（成長） → 向下成長 → 減少。",
+                "examples": "“As you can see by this chart, we predict our sales will increase greatly over the coming months.”\\n（如您在圖表中所見，我們預測在未來的幾個月裡，我們的銷售額將大幅增加。）"
+            },
+            "inquire": {
+                "meaning": "詢問、諮詢 (v.)",
+                "etymology": "in-（向內）+ quire（字根：尋找、詢問 quaer / quir / quest） → 深入往內探詢 → 詢問、諮詢。",
+                "usage": "比一般的 ask 更為正式，常用於商業書信中向對方詢問產品報價、細節或服務資訊。常用結構為 inquire about sth。",
+                "collocations": "• inquire about prices（詢問價格）\\n• inquire via email（透過電子郵件詢問）",
+                "extensions": "• request (v./n. 需求、要求)：re-（往回/再）+ quest（尋找） → 再次尋找 → 要求。\\n• inquiry (n. 詢問、查問)。",
+                "examples": "“I am writing to inquire about your new service plans.”\\n（我寫信來詢問有關貴公司新服務方案的資訊。）"
+            },
+            "inflow": {
+                "meaning": "流入 (n.)",
+                "etymology": "in-（向內）+ flow（流動）→ 流入、湧入。",
+                "usage": "通常用來描述資金、資源、人才或貨物大量進入某個國家、市場或公司。",
+                "collocations": "• capital inflow（資金流入）\\n• cash inflow（現金流入）",
+                "extensions": "無",
+                "examples": "“The government wanted an inflow of foreign investment.”\\n（政府希望有外資流入。）"
+            },
+            "initiate": {
+                "meaning": "開始、創始、發起 (v.)",
+                "etymology": "in-（向內、使成為）+ it（字根：走）+ iate（動詞字尾）→ 引導走入第一步 → 開始、創始、發起。",
+                "usage": "常用於發起一個專案、啟動一項計畫、或是創立一個新流程。",
+                "collocations": "• initiate a project（啟動專案）\\n• initiate a discussion（發起討論）",
+                "extensions": "• initial (adj. 最初的、開始的)。\\n• initiative (n. 倡議、主動權)。",
+                "examples": "“...the new advertising campaign he initiated also drove up expenses quite a bit.”\\n（⋯他發起（開始）的新廣告活動也大幅推高了費用。）"
+            },
+            "import": {
+                "meaning": "進口 (v. / n.)",
+                "etymology": "im-（向內）+ port（搬運、攜帶） → 搬運進來 → 進口。",
+                "usage": "貿易常用字彙，指從國外將貨物引入。",
+                "collocations": "• import duties（進口稅）",
+                "extensions": "• export (v./n. 出口)",
+                "examples": "“Imported goods are subject to local taxes.”"
+            },
+            "income": {
+                "meaning": "收入 (n.)",
+                "etymology": "in-（向內）+ come（走來） → 走進荷包的錢 → 收入。",
+                "usage": "表示個人或公司的財務進帳。",
+                "collocations": "• disposable income（可支配所得）",
+                "extensions": "無",
+                "examples": "“He has a stable source of income.”"
+            },
+            "immigrate": {
+                "meaning": "移入、移民 (v.)",
+                "etymology": "im-（向內）+ migrate（遷移） → 遷移進來定居。",
+                "usage": "專指跨越國界定居於另一國。",
+                "collocations": "無",
+                "extensions": "• emigrate (v. 移出國外)。",
+                "examples": "“His family immigrated to Canada in 2005.”"
+            },
+            "insert": {
+                "meaning": "插入、嵌入 (v.)",
+                "etymology": "in-（向內）+ sert（放置、結合） → 往內放置結合 → 插入。",
+                "usage": "指將物體放進另一個空間內。",
+                "collocations": "• insert a keycard（插入門禁卡）",
+                "extensions": "無",
+                "examples": "“Please insert your card into the machine.”"
+            }
+        },
+        "ex-, e- (向外、出去)": {
+            "expense": {
+                "meaning": "費用、開支 (n.)",
+                "etymology": "ex-（向外）+ pens（字根：支付、花費、衡量 pend / pens） → 衡量並付出去的錢 → 費用、支出。",
+                "usage": "多益情境中多以複數 expenses 出現，特別常用於「營運成本、差旅核銷或部門預算」的討論。",
+                "collocations": "• monthly expenses（每月開銷）\\n• travel expenses（差旅費）\\n• expense report（費用報銷單）\\n• at the expense of...（以⋯為代價、犧牲⋯）",
+                "extensions": "• expensive (adj. 昂貴的)\\n• expend (v. 花費、消耗)：ex-（向外）+ pend（付錢）→ 花費。",
+                "examples": "“The accounting department has suggested that we implement some changes in order to reduce the monthly department expenses.”\\n（會計部門建議我們執行一些變革，以減少每月的部門開支。）"
+            },
+            "exclusion": {
+                "meaning": "排除在外、排斥 (n.)",
+                "etymology": "ex-（向外）+ clus（字根：關閉 clud / clus） → 關在外面 → 排除在外。",
+                "usage": "用於合約或保固條款時，代表「不予理賠、不包括在內」的項目；也用於市場准入或權限限制。",
+                "collocations": "• social exclusion（社會排斥）\\n• exclusion clause（免責條款）\\n• exclusion from...（被排除在⋯之外）",
+                "extensions": "• exclude (v. 排除)：ex-（向外）+ clude（關閉）→ 關在門外。\\n• exclusive (adj. 專有的、獨家的)",
+                "examples": "“Her exclusion from the list of Oscar nominees made people sad.”\\n（她被排除在奧斯卡提名名單之外，令大家感到難過。）"
+            },
+            "export": {
+                "meaning": "出口、出口商品 (v. / n.)",
+                "etymology": "ex-（向外）+ port（字根：搬運、運送 port） → 運送出境 → 出口。",
+                "usage": "在國際貿易與物流情境中極高頻。做動詞時，後方多接介係詞 to；做名詞時，exports 表示出口總額。",
+                "collocations": "• export market（出口市場）\\n• export license（出口許可證）\\n• import and export（進出口業務）",
+                "extensions": "• import (v./n. 進口)\\n• transport (v./n. 運輸)：trans-（跨越）+ port（運送）。",
+                "examples": "“The company exports its products to more than 30 countries.”\\n（這家公司將產品出口到三十多個國家。）"
+            },
+            "exhibition": {
+                "meaning": "展覽、展覽會 (n.)",
+                "etymology": "ex-（向外）+ hib（字根：拿、持、握 hib / habit） + -ition（名詞字尾） → 拿出來展示在外 → 展覽、展示。",
+                "usage": "商務展銷、商展、商務年會最常用字。",
+                "collocations": "• hold an exhibition（舉辦展覽）\\n• exhibition booth（展位、攤位）",
+                "extensions": "• exhibit (v. 展出 / n. 展覽品)\\n• prohibit (v. 禁止) ：pro-（向前）+ hib（握住、攔阻）→ 向前攔阻不讓做。",
+                "examples": "“The Metro Gallery, located near City Hall, is set to hold an exhibition of various works from renowned artist Pierre Cousteau.”\\n（位於市政廳附近的都市畫廊，將為知名藝術家 Pierre Cousteau 的各類作品舉辦展覽。）"
+            },
+            "evaluation": {
+                "meaning": "評估、評價 (n.)",
+                "etymology": "e-（向外）+ valu（字根：價值 val / valu） + -ation（名詞字尾） → 衡量、計算出其外部的價值 → 評估、評價。",
+                "usage": "在人力資源（績效評估）與專案管理中非常核心。",
+                "collocations": "• performance evaluation（績效評估）\\n• workplace evaluation（工作場所評估、考核）",
+                "extensions": "• evaluate (v. 評估、估價)\\n• valuable (adj. 有價值的)",
+                "examples": "“We need to evaluate the project's overall performance.”\\n（我們需要評估這項專案的整體表現。）"
+            },
+            "exceed": {
+                "meaning": "超過、超越 (v.)",
+                "etymology": "ex-（向外、出界）+ ceed（字根：走 ced / ceed / cess） → 走出界限之外 → 超過、超越。",
+                "usage": "常用於描述實際數據或成果「高於預期」或「超出預算」。",
+                "collocations": "• exceed expectations（超出預期）\\n• exceed the budget（超出預算）",
+                "extensions": "• excess (n. 過量、過度)\\n• excessive (adj. 過度的、過分的)\\n• process (n. 過程 / v. 處理)：pro-（向前）+ cess（走）。",
+                "examples": "“The actual costs exceeded our original estimates.”\\n（實際成本超出了我們最初的估計。）"
+            },
+            "exterior": {
+                "meaning": "外部、外觀 / 外部的 (n. / adj.)",
+                "etymology": "ex-（向外）+ teri（拉丁語比較級字尾） → 比較靠外側的 → 外部、外觀。",
+                "usage": "與 interior（內部）相反。多用於店面裝修、房地產與產品外觀設計。",
+                "collocations": "• exterior design（外觀設計）\\n• exterior walls（外牆）",
+                "extensions": "• external (adj. 外部的、外來的)：與內部的（internal）相對。",
+                "examples": "“Vandals painted the exterior of the building.”\\n（故意破壞公物者在建築物的外觀塗鴉。）"
+            },
+            "expose": {
+                "meaning": "暴露、公開、使曝光 (v.)",
+                "etymology": "ex-（向外）+ pose（字根：放置 posit / pose） → 放在外面 → 暴露、公開。",
+                "usage": "常用於「暴露在風險、市場波動」中，或「揭露公司內部問題、不法行為」。",
+                "collocations": "• expose a security risk（暴露安全風險）\\n• expose financial problems（揭露財務問題）\\n• be exposed to...（暴露於⋯之中）",
+                "extensions": "• propose (v. 提議、提出)：pro-（向前）+ pose（放）→ 擺在大家前面。\\n• deposit (v./n. 存款)：de-（向下）+ posit（放）→ 往下存。",
+                "examples": "“The investigation exposed a major security flaw in the system.”\\n（這項調查揭露了系統中的一個重大安全漏洞。）"
+            },
+            "express": {
+                "meaning": "表達、表示 (v. / n.)",
+                "etymology": "ex-（向外）+ press（字根：壓 press） → 往外擠壓（想法或情感） → 表達、表示。",
+                "usage": "商務會談、書信中常用來「表達意見或謝意」；此外也有「快捷、快遞」的意思。",
+                "collocations": "• express an opinion（表達意見）\\n• express gratitude（表達感激）",
+                "extensions": "• impress (v. 使印象深刻)：往內壓下印記。\\n• compress (v. 壓縮、精簡)：壓在一起。",
+                "examples": "“...moved to the United States where he began to dabble in other forms of artistic expression.”\\n（⋯搬到美國，在那裡他開始涉獵其他形式的藝術表達。）"
+            }
+        },
+        "trans- (跨越、轉移)": {
+            "transfer": {
+                "meaning": "轉調、轉移、調職 (v. / n.)",
+                "etymology": "trans-（跨越、轉移）+ fer（字根：攜帶、承受、轉移 fer） → 跨越原本的界限、將人或物攜帶轉移到他處 → 轉調、轉移。",
+                "usage": "在多益人力資源情境中，常用於指「員工在部門間的調動（職務輪調）」；在財務上則代表「資金轉帳/電匯」。",
+                "collocations": "• employee transfer（員工調動）\n• wire transfer（電匯）\n\n實用片語：\n• transfer to...（轉調至⋯）",
+                "extensions": "• refer (v. 參考、參閱 / 提及)：re-（往回）+ fer（攜帶） → 帶領回去看 → 參考。\n• prefer (v. 更偏好)：pre-（在⋯之前）+ fer（帶有） → 擺在前面的偏好。",
+                "examples": "“Are you transferring to the Asian branch of the company?” (您要轉調到公司的亞洲分部嗎？)\n“The manager decided to transfer her to the marketing department.” (經理決定將她調職到行銷部門。)"
+            },
+            "transaction": {
+                "meaning": "交易、買賣 (n.)",
+                "etymology": "trans-（跨越兩方）+ act（字根：做、行動 act） + -ion（名詞字尾） → 跨越買賣雙方所進行的商業行為 → 交易。",
+                "usage": "指任何商業上的買賣、款項交換、或合約往來。在銀行金融與對帳單對話中極常考。",
+                "collocations": "• financial transaction（金融交易）\n• transaction report（交易報告）\n\n實用片語：\n• complete a transaction（完成交易）",
+                "extensions": "• action (n. 行動、動作)。\n• active (adj. 活躍的、主動的)。",
+                "examples": "“There’s also an updated transaction report with the latest information on storage unit sales you’ll need.” (還有一份最新的交易報告，裡面有您需要的儲存庫銷售最新資訊。)"
+            },
+            "transportation": {
+                "meaning": "交通工具、運輸 (n.)",
+                "etymology": "trans-（跨越空間）+ port（字根：搬運、運送 port） + -ation（名詞字尾） → 跨越不同地點進行的大規模搬運 → 交通工具、運輸系統。",
+                "usage": "指運送旅客或貨物的系統、工具或整體費用。在差旅報銷政策（Reimbursement）中非常核心。",
+                "collocations": "• public transportation（大眾運輸）\n• transportation infrastructure（交通基礎建設）",
+                "extensions": "• import (v./n. 進口)。\n• export (v./n. 出口)。\n• portable (adj. 可攜式的、手提的)。",
+                "examples": "“That includes your accommodation, transportation while you’re there, and your meals.” (那包括您的住宿、在當地的交通工具（交通費）以及餐費。)\n“The government is investing in transportation infrastructure.” (政府正投資於交通基礎建設。)"
+            },
+            "transport": {
+                "meaning": "運輸、運送 (v.)",
+                "etymology": "trans-（跨越、轉移）+ port（字根：搬運、運送 port） → 將貨物、產品搬運跨越不同地區 → 運送、運輸。",
+                "usage": "與 transportation 不同，transport 多在多益「物流（Logistics）」情境中作動詞，指具體運送貨物的動作。",
+                "collocations": "• transport goods（運送貨物）\n• transport cost（運輸成本）",
+                "extensions": "• portfolio (n. 投資組合、作品集)。",
+                "examples": "“We need to transport these goods by next Monday.” (我們需要在下週一前運輸這些貨物。)\n“We need to transport the goods before Friday.” (我們需要在星期五前運送這批貨物。)"
+            },
+            "transform": {
+                "meaning": "轉變、轉型 (v.)",
+                "etymology": "trans-（轉變、跨越）+ form（字根：形狀、形式 form） → 跨越或改變原本的形狀與形式 → 轉變、轉型。",
+                "usage": "指公司整體的策略改革、市場轉型或組織重組。",
+                "collocations": "• transform the business（使企業轉型）\n• digital transformation（數位轉型）",
+                "extensions": "• formal (adj. 正式的)：符合特定格式的。\n• reform (v./n. 改革、改進)：re-（重新）+ form（形狀） → 重新塑形 → 改革。",
+                "examples": "“The company plans to transform its business model.” (公司計畫轉型（改變）其商業模式。)"
+            },
+            "transmit": {
+                "meaning": "傳送、傳輸 (v.)",
+                "etymology": "trans-（跨越）+ mit（字根：送出、發出 mit / miss） → 跨越空間或距離傳送出去 → 傳送、傳輸。",
+                "usage": "多用於資訊安全、電子商務與技術工程中「數據、訊號或資料的遠端傳輸」。",
+                "collocations": "• transmit data（傳輸資料）\n• transmit signals（傳輸訊號）\n\n實用片語：\n• be transmitted securely（被安全地傳輸）",
+                "extensions": "• submit (v. 提交、呈交)：sub-（在...之下）+ submit（送出） → 由下往上呈送 → 提交。\n• permit (v. 允許 / n. 許可證)：per-（貫穿）+ mit（送出） → 讓其通過並行進 → 允許。",
+                "examples": "“The data is transmitted securely through the company's network.” (資料會透過公司的網路安全地傳輸。)"
+            }
+        },
+        "sub-, sug- (在⋯之下、低於、次要)": {
+            "suggest": {
+                "meaning": "提議、建議 (v.)",
+                "etymology": "sug-（同化自 sub-，表示「由下往上」）+ gest（字根：攜帶、帶來 gest） → 從底下委婉地把想法「帶上來」呈獻給上級 → 提議、建議。",
+                "usage": "在多益會議與專案討論情境中極高頻。常用句型為 suggest + that + 主詞 + (should) + 原形動詞。",
+                "collocations": "• suggest changes（建議變革）\n• suggest a solution（建議解決方案）",
+                "extensions": "• suggestion (n. 建議、提議)：字尾 -ment 或 -tion 用於形成名詞。",
+                "examples": "“The accounting department has suggested that we implement some changes in order to reduce the monthly department expenses.”（會計部門建議我們執行一些變革，以減少每月的部門開支。）"
+            },
+            "submit": {
+                "meaning": "提交、呈交 (v.)",
+                "etymology": "sub-（在⋯之下）+ mit（字根：送出、發出 mit / miss） → 站在下屬或申請者的位置「送上去」給上級或機構審查 → 提交、呈交。",
+                "usage": "用於將報告、合約、報銷單、申請書等遞交給相關負責人。",
+                "collocations": "• submit a report（提交報告）\n• submit an application（遞交申請）",
+                "extensions": "• submission (n. 提交物、呈遞)。\n• submissive (adj. 服從的、順從的)。",
+                "examples": "“Please submit your expense report by Friday.”（請於星期五前提交您的費用報告。）\n“Applications for internships and paid positions may also be submitted.”（實習與給薪職缺的申請也可能可以被提交。）"
+            },
+            "subject": {
+                "meaning": "主題、須服從的、使遭受 (n. / adj. / v.)",
+                "etymology": "sub-（在⋯之下）+ ject（字根：投、拋 ject） → 扔到某個管轄或控制的力量之下 → 主題、臣民、易遭受的、使服從。",
+                "usage": "在商業合約、政策公告或機票條款中，be subject to change（易有變動）與 be subject to approval（須經批准）是極高頻的關鍵句型。\n\n【名詞用法】：主題 / 話題、學科 / 科目、受試者 / 研究對象、國民 / 臣民。\n【動詞用法】：使遭受 / 使承受 (be subjected to...)。",
+                "collocations": "當「形容詞」使用（常搭配 be subject to）：\n• 須服從的 / 受約束的\n• 視⋯而定 / 取決於⋯\n• 易受⋯影響的",
+                "extensions": "無",
+                "examples": "“The subject of today's meeting is budget planning.”（今天會議的主題是預算規劃。）\n“Mathematics is my favorite subject.”（數學是我最喜歡的科目。）\n“The researchers interviewed 50 subjects for the study.”（研究人員訪問了 50 位研究受試者。）\n“Imported goods are subject to local taxes.”（進口商品須繳納當地稅捐。）\n“The event is subject to change depending on the weather.”（活動是否變動將視天氣而定。）\n“He was subjected to harsh treatment.”（他遭受了嚴酷的對待。）"
+            },
+            "subscription": {
+                "meaning": "訂閱、訂閱服務 (n.)",
+                "etymology": "sub-（在⋯之下）+ script（字根：寫 scrib / script） → 在合約或文件「最下方簽名」以表示同意付款訂購 → 訂閱、訂購。",
+                "usage": "多指付費訂閱軟體服務（SaaS）、商業期刊、培訓平台等。",
+                "collocations": "• annual subscription（年度訂閱）\n• subscription service（訂閱服務）",
+                "extensions": "• subscribe (v. 訂閱、簽署、同意)。\n• subscriber (n. 訂閱者)：字尾加上 -er 表示從事該動作的人。",
+                "examples": "“Our company offers an annual subscription to the online training platform.”（本公司提供線上培訓平台的年度訂閱服務。）"
+            },
+            "subsequently": {
+                "meaning": "隨後、接著、之後 (adv.)",
+                "etymology": "sub-（表示「緊接其後、在⋯之後」）+ sequ（字根：跟隨 sequ / sec）+ -ly（副詞字尾） → 緊緊跟隨著上一個事件而發生的 → 隨後、之後。",
+                "usage": "常用於商業報告、專案時程說明或事件因果關係的描述，作為過渡性的轉折詞。此單字常收錄於多益字根表中關於「順序、跟隨（sequ）」的專屬分組中。",
+                "collocations": "• subsequently develop（隨後發展）\n• subsequently adjust（隨後調整）",
+                "extensions": "• subsequent (adj. 隨後的、後續的)。\n• sequence (n. 順序、連續、序列)。",
+                "examples": "(請參照商務用法與常見搭配詞，作為過渡性轉折詞使用)"
+            },
+            "subway": {
+                "meaning": "地鐵 (n.)",
+                "etymology": "sub-（地底下）+ way（道路） → 地底下的路。",
+                "usage": "交通與通勤情境常見單字。",
+                "collocations": "• take the subway（搭地鐵）",
+                "extensions": "無",
+                "examples": "“I usually take the subway to work.”（我通常搭地鐵上班。）"
+            },
+            "submarine": {
+                "meaning": "潛水艇 (n.)",
+                "etymology": "sub-（在⋯之下）+ marine（海洋的） → 海面底下的船隻。",
+                "usage": "一般名詞用法。",
+                "collocations": "無",
+                "extensions": "無",
+                "examples": "“The submarine navigated through the deep ocean.”（潛水艇在深海中航行。）"
+            },
+            "subordinate": {
+                "meaning": "下屬 / 從屬的、次要的 (n. / adj.)",
+                "etymology": "sub-（在⋯之下/次要）+ ordin（秩序、級別） → 職級在他人之下的人 → 下屬。",
+                "usage": "常用於辦公室人事管理、層級架構等情境。",
+                "collocations": "• subordinate to...（從屬於⋯）",
+                "extensions": "無",
+                "examples": "“He is friendly to his subordinates.”（他對下屬很友善。）"
+            }
+        },
+        "super-, sur- (在⋯之上、超越)": {
+            "supervise": {
+                "meaning": "監督、管理 (v.) / supervisor 主管、監督者 (n.)",
+                "etymology": "super-（在⋯之上）+ vis（字根：看 vis / vid） → 站在高處往下看、審視 → 監督、管理。",
+                "usage": "在多益工廠管理、人事考核、跨部門協調情境中極為高頻。常用結構為 supervise sb/sth，或 under the supervision of sb（在某人的監督下）。",
+                "collocations": "• shift supervisor（值班主管）\n• supervise operations（監督營運）",
+                "extensions": "• supervision (n. 監督、管理)。\n• visible (adj. 可見的)。\n• vision (n. 願景、視野)。",
+                "examples": "“Please see your shift supervisor for more information regarding any changes to your schedule.”（請諮詢您的班值主管，以獲取有關日程安排變更的更多資訊。）\n“The department head was promoted to regional manager and placed in charge of supervising all operations of that particular branch.”（部門主管被晉升為區域經理，並負責監督該特定分部的所有營運。）"
+            },
+            "superior": {
+                "meaning": "優越的、上級的 (adj.) / 上司、長官 (n.)",
+                "etymology": "super-（在⋯之上）+ -ior（形容詞比較級字尾） → 地位或品質在他人之上的 → 優越的、上級的。",
+                "usage": "在商務寫作中，可用於形容產品的「優異品質（superior quality）」；作名詞時，與 subordinate（下屬）相對，代表「上級、上司」。此字作為 super-（在上、超過）的核心代表字列出。",
+                "collocations": "• superior quality（優異的品質）\n• immediate superior（直屬上司）",
+                "extensions": "• inferior (adj. 較差的、下級的) — 與 superior 相反。",
+                "examples": "（請參照商務用法與常見搭配詞，作為形容詞或名詞使用）"
+            },
+            "supermarket": {
+                "meaning": "超級市場 (n.)",
+                "etymology": "super-（超越、在⋯之上）+ market（市場） → 規模超越一般傳統市場的商場 → 超級市場。",
+                "usage": "一般名詞用法。",
+                "collocations": "無",
+                "extensions": "• marketing (n. 行銷)。",
+                "examples": "（無例句）"
+            },
+            "supernatural": {
+                "meaning": "超自然的 (adj.)",
+                "etymology": "super-（超越）+ natural（自然的） → 超越自然界常理與力量的 → 超自然的。",
+                "usage": "一般形容詞用法。",
+                "collocations": "無",
+                "extensions": "無",
+                "examples": "（無例句）"
+            },
+            "surpass": {
+                "meaning": "超過、超越、優於 (v.)",
+                "etymology": "sur-（超越）+ pass（通過、跨步） → 跨步走到了別人的前面（上方） → 超越、勝過。",
+                "usage": "常用於描述銷售表現、利潤、或是活動成果「超出原先的預期或目標」。",
+                "collocations": "• surpass expectations（超越預期）\n• surpass competitors（勝過競爭對手）",
+                "extensions": "無",
+                "examples": "“The event's success has surpassed everyone's expectations.”（活動的成功超越了所有人的預期。）"
+            },
+            "surplus": {
+                "meaning": "盈餘、剩餘 (n.) / 多餘的、過剩的 (adj.)",
+                "etymology": "sur-（超過、超越）+ plus（多、加） → 超過原本所需而「多出來」的數量 → 盈餘、過剩。",
+                "usage": "常用於財務管理（預算盈餘 budget surplus）、國際貿易（貿易順差 trade surplus），或是指生產過剩、多餘的庫存物資（surplus stock）。",
+                "collocations": "• surplus stock / inventory（過剩庫存）\n• capital surplus（資本盈餘）",
+                "extensions": "無",
+                "examples": "（請參照商務用法與常見搭配詞，作為名詞或形容詞使用）"
+            },
+            "surface": {
+                "meaning": "表面、外觀 (n.)",
+                "etymology": "sur-（在⋯之上）+ face（臉、面） → 在最上面的那張臉（最外層的一面） → 表面、外觀。",
+                "usage": "可指產品的實體表面（如螢幕、外殼）；在抽象商業情境中，常搭配 surface 當動詞，表示「（潛在問題、隱憂）浮上檯面」。",
+                "collocations": "• on the surface（表面上）\n• scratch the surface（僅觸及皮毛、淺嚐輒止）",
+                "extensions": "無",
+                "examples": "（無例句）"
+            }
+        },
+        "up- (向上、提升)": {
+            "upcoming": {
+                "meaning": "即將發生的、即將到來的 (adj.)",
+                "etymology": "up-（向上、迎面而來）+ coming（來） → 迎面走上來的 → 即將到來的、即將發生的。",
+                "usage": "專門用來修飾「即將舉辦的活動、會議、出差行程、產品發表或接下來的月份」。",
+                "collocations": "• upcoming trip（即將到來的旅行 / 出差）\n• upcoming event（即將舉辦的活動）\n• upcoming election（即將到來的選舉）",
+                "extensions": "• ongoing (adj. 進行中的)：on (持續) + going (走) → 持續進行中的。\n• coming (adj. 接下來的、即將到來的)。",
+                "examples": "“I heard you have some questions about your upcoming trip to the trade fair in Chicago...” (我聽說您對即將到來的芝加哥展銷會之旅有一些疑問⋯)"
+            },
+            "upgrade": {
+                "meaning": "升級、提升 (v. / n.)",
+                "etymology": "up-（向上）+ grade（字根：步、階級、等級 grad） → 往更高的階級、等第提升 → 升級、提升。",
+                "usage": "在技術與日常商務中非常核心，可作及物動詞（如升級系統、頻寬、座位等），亦可作可數名詞表示「升級項目」或「升級後的配備」。",
+                "collocations": "• upgrade the system（升級系統）\n• upgrade the bandwidth（升級頻寬）\n• system upgrade（系統升級）",
+                "extensions": "• downgrade (v./n. 降級)：down- (向下) + grade (等級)。\n• gradual (adj. 逐漸的、一步步的)：源自 step (步)。",
+                "examples": "“Are we upgrading the bandwidth or the online storage capacity?” (我們是要升級頻寬，還是線上儲存空間的容量？)\n“These upgrades aren’t going to be cheap.” (這些升級（硬體/方案）可不便宜。)"
+            },
+            "updated": {
+                "meaning": "最新的、更新後的 (adj.)",
+                "etymology": "up-（向上、拉至最新）+ date（日期）+ -ed（形容詞字尾） → 日期拉到最前端、最新狀態的 → 最新的、經更新的。",
+                "usage": "常用來修飾需要與時俱進的文件、報告、政策、數據或合約，代表這是融入了最新變動的版本。",
+                "collocations": "• updated transaction report（最新的交易報告）\n• updated version（最新版本 / 經更新的版本）\n• updated policy（最新修訂的政策）",
+                "extensions": "• update (v. 更新 / n. 最新資訊)。\n• outdated (adj. 過時的)：out- (超出) + date (日期) → 超出日期的 → 過時的。",
+                "examples": "“There’s also an updated transaction report with the latest information on storage unit sales you’ll need.” (還有一份最新的交易報告，裡面有您需要的儲存庫銷售最新資訊。)\n“As there have been changes to the company policy regarding sick leave and absence from work lately, please familiarize yourselves with the updated version.” (由於最近公司關於病假和缺勤的政策有所變動，請大家熟悉一下更新後的（最新）版本。)"
+            },
+            "upstairs": {
+                "meaning": "在樓上、往樓上 (adv.) / 樓上 (n.)",
+                "etymology": "up-（在上面）+ stairs（樓梯） → 處在樓梯之上的空間 → 在樓上地、往樓上地。",
+                "usage": "空間方位副詞，修飾動詞或單獨作地方副詞，常用於辦公大樓、工廠或會場內引導方向。",
+                "collocations": "• go upstairs（上樓、往樓上走）\n• be located upstairs（位於樓上）",
+                "extensions": "• downstairs (adv. 在樓下、往樓下)。",
+                "examples": "“The technician is upstairs, I think.” (我想，技術人員應該在樓上。)"
+            }
+        },
+        "over- (在⋯上方、超過)": {
+            "overseas": {
+                "meaning": "在海外、向國外 (adv.) / 海外的 (adj.)",
+                "etymology": "over-（越過、在⋯之外）+ sea（海洋）+ -s（副詞字尾） → 越過海洋、去到大洋之外 → 在海外地、海外的。",
+                "usage": "在多益國際商務情境中，常作副詞修飾動詞（如 travel, expand, ship），亦常作形容詞修飾名詞（如 overseas market, overseas branch）。",
+                "collocations": "• travel overseas（去海外出差／旅行）\n• overseas market（海外市場）\n• overseas assignment（派駐海外工作、駐外任務）",
+                "extensions": "• sea (n. 海洋)。",
+                "examples": "“Yes, I do enjoy travelling overseas a lot.”（是的，我確實非常喜歡去海外旅行。）"
+            },
+            "overall": {
+                "meaning": "整體的、全面的 (adj.) / 總體上 (adv.)",
+                "etymology": "over-（覆蓋在⋯之上）+ all（全部） → 覆蓋在所有事物之上的 → 整體的、全面的。",
+                "usage": "用來形容企業的「整體績效、全面計畫、總預算」等。在商業簡報與財務分析報告中，常用於得出總結性的結論。",
+                "collocations": "• overall performance（整體表現、整體績效）\n• overall strategy（整體策略）\n• overall budget（總預算）",
+                "extensions": "• all (adj. 全部的)。",
+                "examples": "“We need to evaluate the project's overall performance.”（我們需要評估這項專案的整體表現。）"
+            },
+            "overtime": {
+                "meaning": "加班、加班時間 (n.) / 加班地 (adv.)",
+                "etymology": "over-（超過、過度）+ time（時間） → 超過正常規定的工作時間 → 加班。",
+                "usage": "在多益人事管理（Personnel）與工廠生產情境中極為常見，常搭配動詞 work 表達「加班」，或與 pay、hours 連用代表「加班費」與「加班時數」。",
+                "collocations": "• work overtime（加班）\n• overtime pay（加班費）\n• overtime rate（加班費率）",
+                "extensions": "• time (n. 時間)。",
+                "examples": "（請參照商務用法與常見搭配詞）"
+            },
+            "overweight": {
+                "meaning": "超重的、過重的 (adj.) / 超重 (n.)",
+                "etymology": "over-（超過、過度）+ weight（重量） → 超過標準的重量 → 超重。",
+                "usage": "在多益「航空運輸、貨運物流（Logistics）」情境中，常用於指行李、貨物「超重」；或在「員工健康與保險管理（Health）」情境中指體重過重。",
+                "collocations": "• overweight luggage / baggage（超重行李）\n• overweight fee（超重費）",
+                "extensions": "• weight (n. 重量)。\n• weigh (v. 稱重、衡量)。",
+                "examples": "（請參照商務用法與常見搭配詞）"
+            },
+            "overlook": {
+                "meaning": "忽視、忽略 / 俯瞰 (v.)",
+                "etymology": "over-（超過、在⋯上方）+ look（看） → （抽象）看得太過去、眼神直接越過，導致「忽視、遺漏」。（物理）站在高處往下方看，即「俯瞰」。",
+                "usage": "在多益閱讀測驗中，常表示「忽略了細節、錯誤或合約條款」；另外在飯店住宿、旅遊或房地產情境中，常表示「房間/辦公室面朝（俯瞰）特定景觀」。",
+                "collocations": "• overlook a mistake（忽略一個錯誤）\n• overlook details（漏掉細節）\n• overlook the harbor（俯瞰港口）",
+                "extensions": "• look (v. 看)。",
+                "examples": "（請參照商務用法與常見搭配詞）"
+            }
+        },
+        "a-, ac-, ad-, ap-, ar- (朝向、附加)": {
+            "accounting": {
+                "meaning": "會計 (n.) / account 帳號、說明 (n. / v.)",
+                "etymology": "ac-（朝向、去）+ count（字根：計算 count） → 去進行計算、把帳目算清楚 → 會計、帳務、帳號。",
+                "usage": "accounting 在多益中常作為不可數名詞代表會計學或公司會計部門；account 常見動詞用法為 account for（佔了⋯比例、解釋⋯原因）。",
+                "collocations": "• accounting department（會計部門）\n• log into an account（登入帳號）\n• open an account（開戶）",
+                "extensions": "• accountant (n. 會計師)\n• accountability (n. 責任、義務)",
+                "examples": "“The accounting department has suggested that we implement some changes in order to reduce the monthly department expenses.”\n“To claim your discount coupon, simply log into your account and click on the coupon below.”"
+            },
+            "additional": {
+                "meaning": "額外的、附加的 (adj.) / addition 增加 (n.)",
+                "etymology": "ad-（附加、朝向）+ dit（字根：給予 dit） + -onal（形容詞字尾） → 額外再「給予上去」的 → 額外的、附加的。",
+                "usage": "通常用來形容額外的費用、預算、時間、文件或人手，表達在現有的基礎上進行「附加」。",
+                "collocations": "• additional charge / fee（額外收費）\n• additional information（附加資訊）\n• additional documents（額外文件）\n\n實用片語：\n• in addition to...（除了⋯之外還⋯）",
+                "extensions": "• add (v. 增加、添加)\n• additive (n. 添加劑)",
+                "examples": "“As we currently find ourselves short on staff, all maintenance and repair jobs will require an additional three working days to complete.”\n“They might need to provide some additional documents.”"
+            },
+            "appreciate": {
+                "meaning": "非常感謝、欣賞、升值 (v.)",
+                "etymology": "ap-（朝向、給予）+ preci（字根：價值 preci / val） → 給予、判定其應有的價值 → 非常感謝、欣賞、重視（在財務上也指資產升值）。",
+                "usage": "在商務書信中，appreciate 常用來表達對他人協助的誠摯感謝。後方可以直接接「事物」或「V-ing（動詞-ing）」，但不能直接接人（例如：I appreciate your help (O)，I appreciate you (X)）。",
+                "collocations": "• highly appreciate（高度感激）\n• show appreciation（表示感謝）",
+                "extensions": "• appreciable (adj. 可觀的、值得重視的)\n• depreciate (v. 貶值、輕視) ：de-（向下）+ preci（價值） → 價值往下掉 → 貶值。",
+                "examples": "“Thank you, that’s much appreciated.”"
+            },
+            "apply": {
+                "meaning": "申請、應用、適用 (v.) / application 申請、應用 (n.)",
+                "etymology": "ap-（朝向）+ ply（字根：折疊、重疊 ple / ply / plic） → 把注意力或心力「折疊並貼覆」在某個目標上 → 申請、應用、適用。",
+                "usage": "作「申請」時，為不及物動詞，固定搭配 apply for（申請職缺／護照／貸款）與 apply to（向某機構申請）。\n作「應用／塗抹」時，為及物動詞，結構為 apply A to B（把 A 應用在 B 上）。",
+                "collocations": "• apply for a position（申請職位）\n• job application（求職申請）\n• application form（申請表格）",
+                "extensions": "• applicant (n. 申請人)\n• applicable (adj. 適用的)",
+                "examples": "“To apply for a new credit card.”\n“Some restrictions apply.”\n“Have you reviewed the applications yet?”"
+            },
+            "arrange": {
+                "meaning": "安排、籌劃 (v.) / arrangement 安排 (n.)",
+                "etymology": "ar-（朝向、去）+ rang（字根：隊伍、排列 rang） → 朝向特定順序進行排列 → 安排、整頓。",
+                "usage": "在多益情境中，常指「安排會議、行程、飯店或交通準備」。名詞形式 arrangement 常用複數 arrangements 代表整體活動的籌備工作。",
+                "collocations": "• arrange a meeting（安排會議）\n• make arrangements for（為⋯做安排／籌備）\n• travel arrangements（商旅行程安排）",
+                "extensions": "無",
+                "examples": "“Is there anything else that still needs to be arranged?”\n“Bill, could you make the arrangements?”\n“My secretary will phone you to arrange a meeting.”"
+            },
+            "amount": {
+                "meaning": "數額、數量 (n.) / 總計 (v.)",
+                "etymology": "a-（同化自 ad-，朝向）+ mount（字根：登上、山 mount） → 堆疊堆高到山頂的總數 → 數量、金額、總額。",
+                "usage": "一般用於修飾「不可數名詞」（如 amount of money, amount of storage）。",
+                "collocations": "• a large amount of（大筆的、大量的）\n• total amount（總額）",
+                "extensions": "• mountain (n. 山)\n• mount (v. 攀登、安裝)",
+                "examples": "“Yes, you can increase the amount easily.”\n“...avoid losing large amounts of money.”"
+            },
+            "attract": {
+                "meaning": "吸引 (v.)",
+                "etymology": "at-（朝向）+ tract（拉） → 朝向自己拉過來 → 吸引。",
+                "usage": "常用於行銷與業務情境中吸引顧客或投資者。",
+                "collocations": "• attract customers（吸引顧客）\n• customer base（客戶群）",
+                "extensions": "無",
+                "examples": "“...I believe we would be able to attract a large customer base.”"
+            },
+            "accept": {
+                "meaning": "接受、收到 (v.)",
+                "etymology": "ac-（朝向）+ cept（拿） → 朝向自己拿過來 → 接受、收到。",
+                "usage": "常用於接受職位、提議或條款。",
+                "collocations": "• accept a position（接受職位）\n• accept an offer（接受錄取通知）",
+                "extensions": "無",
+                "examples": "“Having accepted a new position working with the company’s main competition...”"
+            },
+            "access": {
+                "meaning": "門禁卡、進入權限、存取 (n. / v.)",
+                "etymology": "ac-（朝向）+ cess（走） → 朝向某處走去 → 進入、存取。",
+                "usage": "常見於資訊安全、辦公室門禁或資料庫存取情境。",
+                "collocations": "• access card（門禁卡）\n• gain access to（獲得存取權）",
+                "extensions": "無",
+                "examples": "“We’ll show you around the offices, get you set up with your access card...”"
+            }
+        },
+        "apo- (遠離、分開)": {
+            "apologize": {
+                "meaning": "道歉、認錯、謝罪 (v.)",
+                "etymology": "apo-（遠離、分開）+ log（字根：言語、說話）+ -ize（動詞字尾） → 藉由「言語」解釋，讓自己「遠離」罪責或指控 → 道歉、認錯、謝罪。",
+                "usage": "在商業信評、客服信件或官方聲明中，用於正式、隆重地表達歉意。後方接「道歉的原因」時用 for，對象用 to。",
+                "collocations": "• sincerely apologize（誠摯地道歉）\n• apologize for sth（為某事道歉）\n• apologize to sb（向某人道歉）\n\n實用片語：\n• apologize for the mistake（為錯誤道歉）\n• apologize for the inconvenience（為造成的不便道歉）",
+                "extensions": "無",
+                "examples": "“I apologize for this mistake.”（我為這個錯誤道歉。）\n“We would like to sincerely apologize for the error.”（我們想為此錯誤表達誠摯的歉意。）\n“Again, we apologize for the mistake and any inconvenience it caused.”（我們再次為此錯誤及所造成的任何不便致上歉意。）"
+            },
+            "apology": {
+                "meaning": "道歉、謝罪 (n.)",
+                "etymology": "apo-（遠離） + log（言語） + -y（名詞字尾） → 表達歉意的言語。",
+                "usage": "多益非常高頻的商務情境。當公司或主辦方出錯（例如伺服器故障、機票重疊）時，常會主動提供升等、折扣或禮品，並說明這是 as an apology（聊表歉意）。",
+                "collocations": "• accept one's apology（接受某人的道歉）\n• offer an apology（表示歉意）\n\n實用片語：\n• as an apology（作為歉意／聊表歉意）",
+                "extensions": "無",
+                "examples": "“She was given a seat in first class as an apology.”（她獲得了頭等艙的座位作為致歉（補償）。）"
+            }
+        },
+        "de- (向下、離開、去除)": {
+            "department": {
+                "meaning": "部門、部、系、處、科、室 (n.)",
+                "etymology": "de-（離開、分開）+ part（字根：部分、分開 part）+ -ment（名詞字尾） → 從公司或組織主體中「切分出來的獨立區塊」 → 部門。",
+                "usage": "在多益企業組織情境中極高頻，代表公司的各級部門；亦可指百貨公司（department store）的商品分類部門。",
+                "collocations": "• department head / manager（部門主管）\n• accounting department（會計部門）\n• sales department（業務部門）",
+                "extensions": "• part (n. 部分、零件 / v. 分離)。\n• partial (adj. 部分的、偏心的)。\n• partner (n. 合夥人、夥伴)。",
+                "examples": "“The accounting department has suggested that we implement some changes in order to reduce the monthly department expenses.”\n“The department head was promoted to regional manager and placed in charge of supervising all operations of that particular branch.”\n“Marco, that’s your department.”"
+            },
+            "decrease": {
+                "meaning": "減少、降低 (v. / n.)",
+                "etymology": "de-（向下）+ creas（字根：成長 cresc / creas） → 成長曲線「向下彎曲」 → 減少、降低。",
+                "usage": "用於描述銷售、市場份額、數據或氣溫的下滑。在商業分析圖表中，常與 sharply（急劇地）或 steadily（穩定地）搭配。",
+                "collocations": "• decrease sharply / significantly（急劇減少）\n• decrease in sales（銷售額下降）",
+                "extensions": "• increase (v./n. 增加)：in-（向內）+ creas（成長）→ 往內部持續成長。",
+                "examples": "“Our share of the market has decreased sharply this year.”"
+            },
+            "demolish": {
+                "meaning": "拆除、拆毀、推翻 (v.)",
+                "etymology": "de-（向下、去除）+ mol（拉：堆、大塊 moles） + -ish（動詞字尾） → 把大型建築堆積物「向下拉倒、拆除」 → 拆除、推翻。",
+                "usage": "多益「辦公室搬遷（Relocation）與營建工程」情境中的核心字，指將舊建築、辦公大樓夷為平地。",
+                "collocations": "• demolish a building（拆除建築）\n• demolish old offices（拆除舊辦公室）",
+                "extensions": "• demolition (n. 拆除、毀壞)。",
+                "examples": "“Their old offices will be demolished.”"
+            },
+            "deposit": {
+                "meaning": "押金、存款、訂金 (n.) / 存款、存放 (v.)",
+                "etymology": "de-（向下、在下面）+ posit（字根：放置 posit / pose） → 將資金或物品「往下放置、存好」以作為擔保 → 押金、存款、存放。",
+                "usage": "在「銀行與金融」情境中，代表將資金存入銀行或帳戶存款；在「房屋租賃」情境中，專指租屋或購屋時的「押金、訂金（security deposit）」。",
+                "collocations": "• security deposit（安全保證金/租屋押金）\n• forfeit a deposit（沒收押金）\n• make a deposit（付訂金/存款）",
+                "extensions": "• propose (v. 提議)：pro-（向前）+ pose（放）→ 擺在大家前面。\n• expose (v. 暴露、公開)：ex-（向外）+ pose（放）→ 擺到外面去。\n• compose (v. 組成、撰寫)：com-（共同）+ pose（放）→ 放在一起。",
+                "examples": "“But be aware that ending the lease early forfeits your deposit.”\n“Tom will need to deposit extra money to leave.”\n“A security deposit is required before moving into the apartment.”"
+            },
+            "decision": {
+                "meaning": "決定、決策 (n.) / decide 決定 (v.)",
+                "etymology": "de-（向下、切斷、去除）+ cise（字根：切 cut） → 將所有多餘的選擇與干擾「一刀切斷」，做出最終判斷 → 決定。",
+                "usage": "不論在專案會議、人事升遷或合約簽署中，decision 皆指公司高層或團隊達成的最終共識。",
+                "collocations": "• make a decision（做出決定）\n• business decision（商務決策）\n• final decision（最終決定）",
+                "extensions": "• precise (adj. 精確的)：pre-（預先）+ cise（切）→ 預先精準切好的尺寸。\n• concise (adj. 簡潔的)：一併切除廢話。",
+                "examples": "“The final decision will depend on the customer's feedback.”\n“He wants his friend to make a decision.”\n“The manager's decision seems reasonable given the current circumstances.”"
+            },
+            "describe": {
+                "meaning": "描述、描繪 (v.) / description 描述 (n.)",
+                "etymology": "de-（向下、記錄）+ scribe（字根：寫 scrib / script） → 在紙上「寫下來、記錄下來」 → 描述、描繪。",
+                "usage": "常用於面試中要求應徵者說明工作經歷，或指產品規格、職位範疇的書面說明（job description）。",
+                "collocations": "• describe in detail（詳細描述）\n• job description（工作說明書/職責描述）",
+                "extensions": "• subscription (n. 訂閱)：sub-（在下）+ script（寫）→ 在文件下方簽名訂購。\n• prescription (n. 處方、規定)：pre-（在...之前）+ script（寫）→ 預先寫好的藥單。",
+                "examples": "“Please describe your previous work experience in detail.”"
+            },
+            "departure": {
+                "meaning": "離開、出發 (n.)",
+                "etymology": "de-（分開、分離）+ part（字根：分開、部分 part）+ -ure（名詞字尾） → 從原本的地方「分開並離開」 → 離開、出發。",
+                "usage": "常用於機場交通、差旅安排中指「航班出發」；在人事上亦可指「員工離職」。",
+                "collocations": "• departure date（出發日期）\n• departure lobby（出境大廳）",
+                "extensions": "• depart (v. 離開、出發)。",
+                "examples": "（請參照商務用法與常見搭配詞）"
+            },
+            "development": {
+                "meaning": "發展、成長 (n.)",
+                "etymology": "de-（表示相反、去除）+ velop（源自古法語，意思是「包裝、包裹」）+ -ment（名詞字尾） → 「把包裝、裹在外面的布拆開」 → 引申為將事物的潛能釋放、展現出來，即「發展、成長、開發」。",
+                "usage": "用於技術開發、專案進展等情境。",
+                "collocations": "• development of new technology（新技術發展）\n• latest development（最新進展）",
+                "extensions": "無",
+                "examples": "“The development of new technology requires significant investment.”\n“The manager has heard of the latest development of the project.”"
+            }
+        },
+        "pro- (向前、在⋯之前)": {
+            "promote": {
+                "meaning": "晉升、促銷、推廣 (v.) / promotion 晉升、促銷 (n.)",
+                "etymology": "pro-（向前）+ mot（字根：移動 mov / mob / mot） → 往前方移動、推動 → 職位「升遷」，或商品「促銷與推廣」。",
+                "usage": "指「職位晉升」，多益中極常考被動式 be promoted to + 職位。\n指「行銷推廣、促銷商品」，作及物動詞，其名詞形式 promotion 常指限時的促銷優惠。",
+                "collocations": "• sales promotion（促銷活動）\n• get promoted（獲得晉升）\n• promote a product（推廣產品）\n\n實用片語：\n• promotion opportunity（晉升機會）",
+                "extensions": "• demote (v. 降職)：de-（向下）+ mote（移動） → 往下拉、降級。\n• motivate (v. 激勵、激發)：使其產生移動、行動的渴望。",
+                "examples": "“Well, I’m not sure if you’ve heard, but I just got promoted to regional manager for our processor manufacturing plant in Asia.”\n“As we’re hiring them to promote our new online clothing shop, I can see how that would be a concern.”\n“...according to the promotion you have going I should receive free shipping for them.”"
+            },
+            "process": {
+                "meaning": "過程、步驟 (n.) / 處理、加工 (v.)",
+                "etymology": "pro-（向前）+ cess（字根：行走 ced / ceed / cess） → 向前行走、一步步前進的歷程 → 過程、步驟。",
+                "usage": "作名詞代表工作流程、生產工序或交易進度；作動詞時在 IT 與金融情境中，代表「處理數據、系統程序或加工材料」。",
+                "collocations": "• manufacturing process（製造過程／工序）\n• application process（申請程序）\n• smooth process（順暢的過程）\n\n實用片語：\n• in the process of...（在⋯的過程中）",
+                "extensions": "• procedure (n. 程序、步驟)：向前進的既定章程。\n• recede (v. 退後、後退)：re-（向後）+ cede（走） → 往後走。",
+                "examples": "“How is the acquisition process of the firm going?”\n“The take-over process is going smoothly.”"
+            },
+            "product": {
+                "meaning": "產品 (n.) / production 生產、產量 (n.)",
+                "etymology": "pro-（向前）+ duct（字根：引導 duc / duct） → 向前引導、帶領出來的結果 → 產品、生產。",
+                "usage": "product 指實體商品或虛擬產品（如軟體、服務）；production 指工廠的生產運作或產量。",
+                "collocations": "• product line（產品線）\n• mass production（大量生產）\n• production cost（生產成本）\n\n實用片語：\n• launch a product（發表／推出新產品）",
+                "extensions": "• productive (adj. 多產的、有成效的)。\n• by-product (n. 副產品)。",
+                "examples": "“The good news is that now that people are aware of our brand and product, we will be able to scale back on the advertising...”"
+            },
+            "project": {
+                "meaning": "專案、計畫 (n.) / 投影、預估 (v.)",
+                "etymology": "pro-（向前）+ ject（字根：投、拋 ject） → 往前方投射出的構想 → 專案、計畫、預估。",
+                "usage": "作名詞指一項有明確目標與時程的「專案計畫」；作動詞時，在財務分析中代表「預估、預測」（如 projected revenue 預估收益）。",
+                "collocations": "• project manager（專案經理）\n• complete a project（完成專案）\n• project deadline（專案截止日期）\n\n實用片語：\n• on project development（關於專案開發／進展）",
+                "extensions": "• reject (v. 拒絕、駁回)：re-（往回）+ ject（丟） → 扔回去 → 拒絕。\n• projection (n. 投影、預估)。",
+                "examples": "“The team completed the project ahead of schedule.”\n“The manager has heard of the latest development of the project.”"
+            },
+            "propose": {
+                "meaning": "提議、提出 (v.) / proposal 提案、建議書 (n.)",
+                "etymology": "pro-（向前）+ pose（字根：放置 posit / pose） → 把想法擺在眾人「面前」 → 提議、提出。",
+                "usage": "在多益中，多指正式地向主管或客戶提交的「商業提案（business proposal）」或「企劃案」。",
+                "collocations": "• submit a proposal（提交提案）\n• business proposal（商業企劃案）\n• reject a proposal（拒絕提案）",
+                "extensions": "• expose (v. 暴露、揭露)：ex-（向外）+ pose（放） → 放到外面去。\n• dispose (v. 處理、配置)：dis-（分開）+ pose（放） → 分開擺放妥當。",
+                "examples": "“The committee will propose a new marketing strategy next week.”\n“The manager decided to reject the proposal because of the high cost.”"
+            },
+            "progress": {
+                "meaning": "進步、進展 (n. / v.)",
+                "etymology": "pro-（向前）+ gress（字根：前進、步 gress / grad） → 向前邁開步伐 → 進展、進步。",
+                "usage": "專門用來描述專案時程（project timeline）、業務進度或個人技能的發展，常作不可數名詞。",
+                "collocations": "• make steady progress（取得穩定進展）\n• progress report（進度報告）",
+                "extensions": "• congress (n. 國會、代表大會)：con-（共同）+ gress（走） → 走到一起開會。\n• gradual (adj. 逐漸的、漸進的)：一步一步來的。",
+                "examples": "“The project is making steady progress despite the tight schedule.”"
+            },
+            "professional": {
+                "meaning": "專業的 (adj.) / professional-grade 專業等級的 (adj.)",
+                "etymology": "pro-（在...之前、公開）+ fess（說、宣告）+ -ional（形容詞字尾） → 在大眾面前公開宣稱其專長與信念 → 具備專業能力的。",
+                "usage": "可用來修飾人員（專業人士、專家）、產品（專業級工具、商用型設備）或指工作態度與溝通技巧。",
+                "collocations": "• professional photographer（專業攝影師）\n• professional ethics（職業道德）",
+                "extensions": "• professor (n. 教授)：在講台前公開講授知識、宣告理論的人。\n• confess (v. 坦白、承認)：con-（完全）+ fess（說） → 完全說出來。",
+                "examples": "“Congratulations on purchasing your new Ultraclear Pro Snap Max, the best professional-grade digital camera available.”\n“It is only for professional photographers.”"
+            }
+        },
+        "inter- (在⋯之間、互相)": {
+            "interview": {
+                "meaning": "面試、採訪、訪談 (n. / v.)",
+                "etymology": "inter-（在⋯之間、互相）+ view（字根：看 vis / vid / view） → 兩方「互相看著對方、面對面審視交流」 → 面試、會面、採訪。",
+                "usage": "作可數名詞指求職面試或審計訪談；作動詞時，後方直接接面試對象。在多益情境中，常與 job 搭配。",
+                "collocations": "• job interview（求職面試）\n• conduct an interview（進行面試）\n• interview employees（訪談員工）\n\n實用片語：\n• be here for an interview（來參加面試）",
+                "extensions": "• interviewee (n. 受訪者、面試者)：interview + -ee（被動動作接受者） → 被面試的人。\n• interviewer (n. 面試官、採訪者)：interview + -er（執行動作者） → 進行面試的人。\n• review (v./n. 審查、複習)：re-（再次） + view（看） → 再次看 → 審查。",
+                "examples": "“Hi. I’m here for an interview with Mrs. Jones.”\n“And may I ask what position the interview is for?”\n“The auditors have interviewed employees.”"
+            },
+            "international": {
+                "meaning": "國際的 (adj.)",
+                "etymology": "inter-（在⋯之間）+ nation（字根：國家、民族）+ -al（形容詞字尾） → 在多個國家「之間」發生的交流 → 國際的。",
+                "usage": "專門用以指涉跨越國界的商業活動、國際貿易或全球市場。常與 national（全國性的、國家的）做概念對比。",
+                "collocations": "• international market（國際市場）\n• international trade（國際貿易）\n• international business（國際商務）",
+                "extensions": "• national (adj. 國家的、全國性的)。\n• multinational (adj. 跨國的)：multi-（多） + national（國家的） → 跨越很多國家的。\n• native (adj. 本土的、本國的)：與出生、國家同源的字彙。",
+                "examples": "“The company has expanded into several international markets.”"
+            },
+            "interact": {
+                "meaning": "互動、交流、相互作用 (v.)",
+                "etymology": "inter-（互相、相互）+ act（字根：行動、作用、做 act） → 兩者或多者之間「互相產生行動與作用」 → 互動、相互影響。",
+                "usage": "多指人際溝通、客戶關係維繫中的「互動與交流」。作不及物動詞，固定與介係詞 with 連用：interact with sb。",
+                "collocations": "• interact with clients（與客戶互動）\n• interact with customers（與顧客溝通）",
+                "extensions": "• interaction (n. 互動、交流)。\n• interactive (adj. 互動的、交互式的)。\n• cooperate (v. 合作)：co-（共同）+ operate（工作） → 共同工作以達成目標。",
+                "examples": "“She also gave some great advice on how to interact with clients, earn their trust, and to explain to them all of the risks involved with investing in the stock market.”"
+            },
+            "interface": {
+                "meaning": "介面、使用者介面 (n.)",
+                "etymology": "inter-（在⋯之間）+ face（字根：臉、面） → 連接兩個不同系統、機器或實體「之間的接觸面」 → 介面。",
+                "usage": "在軟體、科技、智慧型產品開發情境中極高頻。最常與 user（使用者）結合為 user interface（UI，使用者介面）。",
+                "collocations": "• user interface（使用者介面）\n• interface design（介面設計）",
+                "extensions": "• surface (n. 表面)：sur-（在上） + face（面） → 最上面的那一面。\n• clunky (adj. 老舊的、緩慢的、突兀的)：常用於形容介面設計不流暢。",
+                "examples": "“The only real complaint we received was the user interface.”\n“People like it except for the interface.”"
+            }
+        },
+        "circum- (環繞、周圍)": {
+            "circumstance": {
+                "meaning": "情況、處境、情勢 (n.)",
+                "etymology": "circum-（環繞、周圍）+ sta / st（字根：站立、穩定 stand）+ -ance（抽象名詞字尾） → 環繞在我們「四周」站立著的各種人事物 → 情況、環境、處境。",
+                "usage": "常用於描述企業在制定決策、變更政策或面臨市場危機時的「外部情勢或客觀條件」。在商業合約中，也常用於規範特定條件下的責任免除。通常以複數形 circumstances 出現。",
+                "collocations": "• unforeseen circumstances（無法預期的突發狀況）\n• due to circumstances beyond our control（由於我們無法控制的客觀情況）\n• given the current circumstances（考慮到當前的情況）\n\n實用片語：\n• under no circumstances（在任何情況下都絕不⋯）：後方子句必須使用倒裝語態。",
+                "extensions": "• steady / steadily (adj./adv. 穩定的 / 穩定地) — 「站得很穩的」。\n• statement (n. 聲明、對帳單) — 「站出來公開表明的立場或帳目記錄」。",
+                "examples": "“The manager's decision seems reasonable given the current circumstances.”（考慮到目前的情況（處境），經理的決定似乎是合理的。）\n“Under no circumstances should you share this confidential report.”（在任何情況下，你都絕不能外流這份機密報告。）"
+            },
+            "circumference": {
+                "meaning": "圓周、周長 (n.)",
+                "etymology": "circum-（環繞、周圍）+ fer（字根：帶有、承受、傳送 bear, carry）+ -ence（名詞字尾） → 環繞著圓心、往四周「攜帶並延伸」出一整圈的邊界線 → 圓周、周長。",
+                "usage": "多用於產品設計、工程規格、仓储物流中，指測量圓形物體（如管線、鋼印零件、輪胎等）的「圓周長」。",
+                "collocations": "• measure the circumference（測量圓周長）\n• outer circumference（外圓周）",
+                "extensions": "• circumspect (adj. 謹慎的、小心翼翼的)：circum-（四周）+ spect（看） → 做決定前把「四周都看清楚」。\n• circumscribe (v. 限制、約束、劃定界限)：circum-（周圍）+ scribe（寫、畫） → 在周圍畫個圈圈起來。\n• circumnavigate (v. 環航)：circum-（環繞）+ nav（船、航行）。",
+                "examples": "（請參照商務與技術用法及搭配詞使用）"
+            }
+        }
+    },
+    "【狀態、共同與否定】": {
+        "test":{
+            "empty":{
+                
+            }
+        }
+    }
+}
